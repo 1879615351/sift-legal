@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sift Support / 技术支持</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #fafaf9; --card: #ffffff; --ink: #111113; --muted: #66666d; --border: rgba(0,0,0,0.09); }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111113; --card: #1c1c1f; --ink: #f5f5f7; --muted: #a1a1aa; --border: rgba(255,255,255,0.10); }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.72; }
+    main { max-width: 760px; margin: 40px auto; padding: 0 20px 64px; }
+    nav { margin-bottom: 24px; font-size: 13px; }
+    nav a { color: var(--muted); text-decoration: none; margin-right: 16px; }
+    nav a:hover { color: var(--ink); }
+    article { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px 30px; }
+    h1 { font-size: 24px; letter-spacing: -0.4px; margin: 0 0 18px; }
+    h3 { font-size: 15.5px; margin: 20px 0 6px; }
+    p, li { font-size: 14.5px; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="./index.html">← Sift Legal Home</a>
+      <a href="./privacy-policy.html">Privacy / 隐私政策</a>
+      <a href="./terms-of-service.html">Terms / 协议</a>
+    </nav>
+    <article>
+      <h1>Sift Support / 技术支持</h1>
+
+      <h3>Q: Does Sift require an internet connection for PDF layout &amp; formula LaTeX?</h3>
+      <p><strong>No.</strong> Sift bundles quantized on-device ONNX models (PP-DocLayout_plus-L and Pix2Text MFR 1.5) plus native Apple Vision / ML Kit OCR and on-device speech recognition. Element selection, formula recognition, note-taking, and spatial whiteboards work 100% offline.</p>
+
+      <h3>Q: How do I connect an AI assistant?</h3>
+      <p>Open <strong>AI Settings</strong>, select a cloud API provider (DeepSeek, Qwen, Zhipu GLM, Kimi, OpenAI, Anthropic, Google Gemini, or any OpenAI-compatible endpoint) or a local Ollama / LM Studio server, paste your API key, and click Save. Keys are stored solely in your system Keychain / Keystore.</p>
+
+      <h3>Q: 如何在 Mac App Store 沙盒版中关联外部文件夹或 PDF？</h3>
+      <p>点击「导入」或「关联本地文件夹」通过系统文件选择器授权即可。Sift 会自动保存 macOS 安全作用域书签（Security-Scoped Bookmarks），下次启动无需重新授权。</p>
+
+      <h3>Q: 如何备份和跨设备同步我的笔记？</h3>
+      <p>可在「偏好设置 → 同步」开启 iCloud 云盘、WebDAV、S3 或局域网同步，也可在「偏好设置 → 存储与工具」一键导出完整的 <code>.siftbackup</code> 备份文件并在任意新设备还原。</p>
+
+      <h3>Contact / 联系与问题反馈</h3>
+      <ul>
+        <li>Support &amp; Bug Reports: <a href="https://github.com/1879615351/sift-legal/issues">https://github.com/1879615351/sift-legal/issues</a></li>
+        <li>反馈时请附带您的系统版本（macOS / iOS / iPadOS / Android / Windows）、Sift 版本号及复现步骤。</li>
+      </ul>
+    </article>
+  </main>
+</body>
+</html>
